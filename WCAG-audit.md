@@ -13,6 +13,10 @@ Welcome to the the-startup-responsive-interactive-website wiki!
 * 99%
 
 **handmatige tests**
-* tabben werkt goed.
+* tabben werkt niet goed.
 * screenreader werkt goed.
 * de interactieve elementen zijn duidelijk klikbaar (pointer, hoveranimatie)
+
+**tabben: ik heb in deze issue het probleem gefixt.**
+
+https://github.com/toasterbath0758/the-startup-responsive-interactive-website/issues/14
