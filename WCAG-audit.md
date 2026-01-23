@@ -12,6 +12,10 @@ Welcome to the the-startup-responsive-interactive-website wiki!
 **[a11Y] a11yproject checklist uitslag**
 * 99%
 
+**color contrast test issue**
+
+https://github.com/toasterbath0758/the-startup-responsive-interactive-website/issues/13
+
 **handmatige tests**
 * tabben werkt niet goed.
 * screenreader werkt goed.
